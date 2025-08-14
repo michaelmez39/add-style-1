@@ -6,19 +6,25 @@
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
   <link href="style.css" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600" rel="stylesheet">
+  <script src="./js/colorSwitcher.js"></script>
   <title>Auto Data Direct, Inc. Style Guide</title>
-</head>
+  </head>
 
-<body>
+<body data-bs-theme="dark">
   <div class="container-fluid">
-    <div class="row bg-gray-200">
-      <div class="col p-1 border-bottom shadow-sm">
-        <img src="img/logo-add.png" alt="Auto Data Direct, Inc." width=250>
+    <div class="row bg-body-tertiary py-1 border-bottom shadow-sm">
+      <div class="col d-flex align-items-center justify-content-between">
+        <img src="img/logo-add.png" alt="Auto Data Direct, Inc." width=200 id="logo">
+        <div class="form-check form-switch" id="color-switcher">
+          <input class="form-check-input" type="checkbox" role="switch" id="switchCheckDefault"
+            onchange="handleColorChange(event)">
+          <label class="form-check-label mb-0" for="switchCheckDefault"> Dark</label>
+        </div>
       </div>
     </div>
     <div class="row">
       <div class="col-2 gx-0">
-        <nav class="nav nav-pills nav-fill d-flex flex-column bg-gray-100 sticky-top vh-100 border-end">
+        <nav class="nav nav-pills nav-fill d-flex flex-column bg-body-tertiary sticky-top vh-100 border-end">
           <a class="nav-link flex-grow-0 text-start active" href='index.html'>Introduction</a>
           <a class="nav-link flex-grow-0 text-start" href='colors.html'>Color Palette</a>
           <a class="nav-link flex-grow-0 text-start" href='fonts.html'>Fonts and Headers</a>
